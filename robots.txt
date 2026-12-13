@@ -1,2 +1,14 @@
 User-agent: *
 Disallow: /
+
+User-agent: TelegramBot
+User-agent: facebookexternalhit
+User-agent: WhatsApp
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: Discordbot
+User-agent: Slackbot-LinkExpanding
+Allow: /database-lab-2/$
+Allow: /database-lab-2/exercise-01/$
+Allow: /database-lab-2/exercise-01/og-image.png$
+Disallow: /
